@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stage Manager Requirements | Transport System</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f9fafb;
+      color: #333;
+    }
+
+    .header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('oeg.jpg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 42px;
+      letter-spacing: 1px;
+    }
+
+    .requirements-container {
+      max-width: 800px;
+      background: white;
+      margin: 50px auto;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .requirements-container h2 {
+      text-align: center;
+      color: #007bff;
+      margin-bottom: 25px;
+      font-size: 28px;
+    }
+
+    ul.requirements {
+      list-style: none;
+      padding: 0;
+      font-size: 17px;
+    }
+
+    ul.requirements li {
+      background: #f1f5f9;
+      margin: 10px 0;
+      padding: 12px 18px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      transition: 0.3s ease;
+    }
+
+    ul.requirements li:hover {
+      background: #e2e8f0;
+      transform: translateX(5px);
+    }
+
+    ul.requirements li::before {
+      content: "✔";
+      color: #007bff;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .note {
+      margin-top: 25px;
+      background: #eaf4ff;
+      border-left: 5px solid #007bff;
+      padding: 15px;
+      border-radius: 8px;
+      color: #444;
+      font-size: 15px;
+    }
+
+    .back-btn {
+      display: block;
+      text-align: center;
+      margin: 30px auto 10px;
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s ease;
+      width: fit-content;
+    }
+
+    .back-btn:hover {
+      background: #0056b3;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Stage Manager Requirements</h1>
+  </div>
+
+  <div class="requirements-container">
+    <h2>Documents Required</h2>
+    <ul class="requirements">
+      <li>Curriculum Vitae (CV)</li>
+      <li>National Identification Card (ID)</li>
+      <li>High School Certificate</li>
+      <li>Application Letter</li>
+      <li>Photocopy of ID</li>
+      <li>Two (2) Passport Photos</li>
+    </ul>
+
+    <div class="note">
+      <strong>Note:</strong> Ensure that all documents are neatly arranged and valid before submission.
+      Incomplete or unclear copies may lead to disqualification.
+    </div>
+
+    <a href="careers.html" class="back-btn">← Back to Careers</a>
+  </div>
+
+  <footer>
+    <p>© 2025 Libera Impex | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

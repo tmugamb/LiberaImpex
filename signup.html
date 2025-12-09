@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up - Libera Impex</title>
+  <link rel="stylesheet" href="signup.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Create Account</h1>
+    <form id="signupForm">
+      <!-- Full Name -->
+      <div class="input-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" required />
+      </div>
+
+      <!-- Email -->
+      <div class="input-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required />
+      </div>
+
+      <!-- Phone -->
+      <div class="input-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" required />
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required />
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="input-group">
+        <label for="confirm">Confirm Password</label>
+        <input type="password" id="confirm" required />
+      </div>
+
+      <!-- Role Selection -->
+      <div class="input-group">
+        <label for="role">Register As</label>
+        <select id="role" required>
+          <option value="">-- Select Role --</option>
+          <option value="user">User</option>
+          <option value="admin">Admin (limited to 3 accounts)</option>
+        </select>
+      </div>
+
+      <button type="submit">Sign Up</button>
+
+      <p class="redirect">
+        Already have an account? <a href="login.html">Login</a>
+      </p>
+    </form>
+  </div>
+
+  <!-- Firebase Integration -->
+  <script type="module">
+    import { app, db, auth } from "./firebaseConfig.js";
+    import { createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-auth.js";
+    import { collection, addDoc, getDocs } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore.js";
+
+    const form = document.getElementById("signupForm");
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const fullname = document.getElementById("fullname").value;
+      const email = document.getElementById("email").value;
+      const phone = document.getElementById("phone").value;
+      const password = document.getElementById("password").value;
+      const confirm = document.getElementById("confirm").value;
+      const role = document.getElementById("role").value;
+
+      if (password !== confirm) {
+        alert("❌ Passwords do not match!");
+        return;
+      }
+
+      try {
+        // Check number of admins
+        if (role === "admin") {
+          const adminSnap = await getDocs(collection(db, "users"));
+          let adminCount = 0;
+          adminSnap.forEach((doc) => {
+            if (doc.data().role === "admin") adminCount++;
+          });
+          if (adminCount >= 3) {
+            alert("❌ Admin registration limit reached (only 3 allowed).");
+            return;
+          }
+        }
+
+        // Create user in Firebase Auth
+        const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+        const user = userCredential.user;
+
+        // Add user details to Firestore
+        await addDoc(collection(db, "users"), {
+          uid: user.uid,
+          fullname,
+          email,
+          phone,
+          role,
+          createdAt: new Date().toISOString()
+        });
+
+        alert("✅ Account created successfully!");
+        window.location.href = "login.html";
+
+      } catch (err) {
+        console.error(err);
+        alert("❌ Signup failed: " + err.message);
+      }
+    });
+  </script>
+</body>
+</html>

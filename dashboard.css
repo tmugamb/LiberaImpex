@@ -1,0 +1,82 @@
+/* General Dashboard Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f6f9fc;
+  margin: 0;
+  padding: 0;
+}
+
+.dash-header {
+  background: linear-gradient(to right, #c1121f, #0a1f44);
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dash-header button {
+  background: #fff;
+  color: #c1121f;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.dash-header button:hover {
+  background: #ffd60a;
+  color: #0a1f44;
+}
+
+.dash-container {
+  padding: 30px;
+  display: grid;
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+h2 {
+  color: #c1121f;
+  margin-bottom: 15px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+th {
+  background: #0a1f44;
+  color: white;
+}
+
+/* Quick Links */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.links a {
+  display: inline-block;
+  background: #c1121f;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+.links a:hover {
+  background: #a00e18;
+}

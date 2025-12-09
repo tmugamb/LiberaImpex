@@ -1,0 +1,341 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Full page gradient background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(to right, rgb(193, 18, 31), #0a1f44);
+}
+
+/* Navbar */
+header {
+  background: linear-gradient(to right, rgb(193, 18, 31), #0a1f44);
+  padding: 12px 40px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: visible; /* allow dropdown to be visible */
+}
+
+.logo img {
+  height: 55px;
+  width: auto;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #ffd60a;
+}
+
+/* Hero Section with red-white gradient background */
+.hero {
+  background: url("bus4.jpeg");
+  height: 120vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  color: #ffffff;
+}
+
+.overlay h1 {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+/* Booking Box */
+.booking-box {
+  background: linear-gradient(to right, #c1121f, #ffffff);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  display: inline-block;
+}
+
+.booking-box form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.booking-box select,
+.booking-box input,
+.booking-box button {
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.booking-box select,
+.booking-box input {
+  flex: 1;
+  min-width: 120px;
+}
+
+.booking-box button {
+  background: #0a1f44;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.booking-box button:hover {
+  background: #001233;
+}
+
+/* Why Us Section */
+.why-us {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, rgb(193, 18, 31), #0a1f44);
+}
+
+.why-us h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.why-us p {
+  font-size: 1.1rem;
+  color: #ffffff;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Top Destinations */
+.top-destinations {
+  padding: 60px 20px;
+  background: linear-gradient(to right, rgb(160, 7, 33) 50%, #ffffff 80%);
+  text-align: center;
+}
+
+.top-destinations h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.destinations-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.destination-card {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 300px;
+  transition: transform 0.3s;
+}
+
+.destination-card:hover {
+  transform: translateY(-8px);
+}
+
+.destination-card h3 {
+  color: #0a1f44;
+  margin-bottom: 10px;
+}
+
+.destination-card p {
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.destination-card .btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #c1121f;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.destination-card .btn:hover {
+  background: #a00e18;
+}
+
+/* Profile Menu */
+.profile-menu {
+  position: relative;
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.profile-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #fff;
+  transition: transform 0.3s;
+}
+
+.profile-icon:hover {
+  transform: scale(1.1);
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 50px;
+  right: 0;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.dropdown a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #0a1f44;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.dropdown a:hover {
+  background: #c1121f;
+  color: #fff;
+}
+
+/* Show dropdown when profile clicked */
+.profile-menu.active .dropdown {
+  display: block;
+}
+
+/* Services Menu Dropdown */
+.services-menu {
+  position: relative;
+}
+
+.services-menu .dropdown {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: red;
+  min-width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1000;
+}
+
+/* Show dropdown when services-menu is active */
+.services-menu.active .dropdown {
+  display: block;
+}
+
+/* Remove hover dropdown for click-only dropdown */
+/*
+.services-menu:hover .dropdown {
+  display: block;
+}
+*/
+
+.services-menu .dropdown a {
+  display: block;
+  padding: 12px 18px;
+  text-decoration: none;
+  color: #0a1f44;
+  font-size: 14px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.services-menu .dropdown a:hover {
+  background: #c1121f;
+  color: #fff;
+}
+/* Show dropdown when services-menu is active */
+.services-menu.active .dropdown {
+  display: block;
+}
+
+/* Show dropdown when booking-menu is active */
+.booking-menu {
+  position: relative;
+}
+.booking-menu .dropdown {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: red;
+  min-width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1000;
+}
+.booking-menu.active .dropdown {
+  display: block;
+}
+
+/* Show dropdown when careers-menu is active */
+.careers-menu {
+  position: relative;
+  display: block;
+}
+.careers-menu .dropdown {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: red;
+  min-width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  overflow: hidden;
+  z-index: 1000;
+}
+.careers-menu.active .dropdown {
+  display: block;
+}
+.destination-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}

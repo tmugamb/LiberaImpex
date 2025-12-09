@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Driver Requirements | Libera Impex</title>
+  <link rel="stylesheet" href="home.css">
+  <style>
+    /* PAGE-SPECIFIC STYLES */
+    .requirements-header {
+      background: url("driver1.jpeg") center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .requirements-header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.45);
+    }
+
+    .requirements-header h1 {
+      position: relative;
+      font-size: 2.8rem;
+      z-index: 1;
+    }
+
+    .requirements-section {
+      padding: 60px 20px;
+      background: #ffffff;
+      max-width: 900px;
+      margin: 0 auto;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      text-align: left;
+    }
+
+    .requirements-section h2 {
+      color: #c1121f;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .requirements-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .requirements-list li {
+      font-size: 1.1rem;
+      padding: 12px 0;
+      border-bottom: 1px solid #ddd;
+      display: flex;
+      align-items: center;
+      color: #0a1f44;
+    }
+
+    .requirements-list li::before {
+      content: "✔";
+      color: #c1121f;
+      margin-right: 12px;
+      font-weight: bold;
+    }
+
+    .note {
+      text-align: center;
+      margin-top: 25px;
+      color: #333;
+      font-style: italic;
+    }
+
+    .apply-btn {
+      display: inline-block;
+      margin-top: 35px;
+      background: #c1121f;
+      color: #fff;
+      padding: 12px 30px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .apply-btn:hover {
+      background: #a00e18;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER (same navbar as other pages) -->
+  <header>
+    <div class="navbar">
+      <div class="logo">
+        <img src="logo.jpg" alt="Libera Impex Logo">
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+
+          <li class="services-menu">
+            <a href="services.html">Services ▾</a>
+            <div class="dropdown">
+              <a href="passenger.html">Passenger Transport</a>
+              <a href="parcel.html">Parcel Delivery</a>
+              <a href="insurance.html">Insurance</a>
+              <a href="hr.html">Human Resource Programs</a>
+              <a href="pushtotalk.html">Push to Talk Sale</a>
+              <a href="csr.html">Corporate Social Responsibility</a>
+              <a href="tours.html">Tours</a>
+              <a href="rice-tea.html">Rice and Tea Sale</a>
+            </div>
+          </li>
+
+          <li class="booking-menu">
+            <a href="#">Booking ▾</a>
+            <div class="dropdown">
+              <a href="ev-booking.html">Electrical Vehicle Booking</a>
+              <a href="route-booking.html">Route Booking</a>
+            </div>
+          </li>
+
+          <li class="careers-menu">
+            <a href="careers.html">Careers ▾</a>
+            <div class="dropdown">
+              <a href="driver-requirements.html" class="active">Driver Requirements</a>
+              <a href="conductor-requirements.html">Conductor Requirements</a>
+              <a href="stage-manager-requirements.html">Stage Manager Requirements</a>
+            </div>
+          </li>
+
+          <li><a href="membership.html">Investor Membership</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="profile-menu">
+        <img src="neckperson.png" alt="Profile Icon" class="profile-icon">
+        <div class="dropdown">
+          <a href="signup.html">Sign Up</a>
+          <a href="login.html">Login</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO IMAGE -->
+  <section class="requirements-header">
+    <h1>Driver Requirements</h1>
+  </section>
+
+  <!-- REQUIREMENTS SECTION -->
+  <section class="requirements-section">
+    <h2>Minimum Qualifications</h2>
+    <ul class="requirements-list">
+      <li>National Identification Card (ID)</li>
+      <li>Two recent passport-sized photographs</li>
+      <li>KRA PIN Certificate</li>
+      <li>Valid Driving License</li>
+      <li>High School Certificate (KCSE or equivalent)</li>
+      <li>Updated Curriculum Vitae (CV)</li>
+    </ul>
+
+    <p class="note">Ensure that all required documents are valid, up-to-date, and clearly scanned before submission.</p>
+
+    <div style="text-align: center;">
+      <a href="careers.html" class="apply-btn">Back to Careers</a>
+    </div>
+  </section>
+
+  <script src="navbar.js"></script>
+</body>
+</html>

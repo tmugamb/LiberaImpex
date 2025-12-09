@@ -1,0 +1,161 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+/* Hero Section */
+.tours-hero {
+  background: url('tours.jpeg') center/cover no-repeat;
+  height: 70vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.tours-hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.tours-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.tours-hero p {
+  font-size: 1.3rem;
+}
+
+/* About Section */
+.about-tours {
+  padding: 60px 20px;
+  text-align: center;
+  background: linear-gradient(to right, rgb(193, 18, 31), #0a1f44);
+  color: #fff;
+}
+
+.about-tours h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about-tours p {
+  max-width: 800px;
+  margin: 10px auto;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* Highlights Section */
+.tour-highlights {
+  background: #fff;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.tour-highlights h2 {
+  font-size: 2rem;
+  color: #0a1f44;
+  margin-bottom: 40px;
+}
+
+.highlights-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.highlight {
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.highlight:hover {
+  transform: translateY(-8px);
+}
+
+.highlight img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.highlight h4 {
+  color: #c1121f;
+  margin-top: 15px;
+  font-size: 1.2rem;
+}
+
+.highlight p {
+  color: #444;
+  font-size: 0.95rem;
+  padding: 10px 15px 20px;
+}
+
+/* Contact Section */
+.contact-info {
+  background: linear-gradient(to right, #0a1f44, #c1121f);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+.contact-box {
+  background: rgba(255,255,255,0.1);
+  display: inline-block;
+  padding: 25px 40px;
+  border-radius: 10px;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.contact-box p {
+  margin: 8px 0;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffd60a;
+  color: #0a1f44;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #ffb703;
+}
+
+/* Footer */
+footer {
+  background: #0a1f44;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}

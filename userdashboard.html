@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Dashboard - Libera Impex</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <header class="dash-header">
+    <h1>Welcome to Your Dashboard</h1>
+    <button id="logoutBtn">Logout</button>
+  </header>
+
+  <main class="dash-container">
+    <section class="card">
+      <h2>👤 My Profile</h2>
+      <p><strong>Name:</strong> <span id="fullname"></span></p>
+      <p><strong>Email:</strong> <span id="email"></span></p>
+      <p><strong>Phone:</strong> <span id="phone"></span></p>
+      <p><strong>Role:</strong> <span id="role"></span></p>
+    </section>
+
+    <section class="card">
+      <h2>📦 Quick Links</h2>
+      <div class="links">
+        <a href="route-booking.html">Book a Route</a>
+        <a href="ev-booking.html">Book EV</a>
+        <a href="parcel.html">Send a Parcel</a>
+        <a href="contact.html">Contact Support</a>
+      </div>
+    </section>
+  </main>
+
+  <script type="module">
+    import { app, db, auth } from "./firebaseConfig.js";
+    import { getDocs, collection } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore.js";
+    import { signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-auth.js";
+
+    const logoutBtn = document.getElementById("logoutBtn");
+
+    logoutBtn.addEventListener("click", async () => {
+      await signOut(auth);
+      window.location.href = "login.html";
+    });
+
+    onAuthStateChanged(auth, async (user) => {
+      if (!user) {
+        window.location.href = "login.html";
+        return;
+      }
+
+      const usersSnap = await getDocs(collection(db, "users"));
+      usersSnap.forEach((doc) => {
+        const data = doc.data();
+        if (data.uid === user.uid) {
+          document.getElementById("fullname").textContent = data.fullname;
+          document.getElementById("email").textContent = data.email;
+          document.getElementById("phone").textContent = data.phone;
+          document.getElementById("role").textContent = data.role;
+        }
+      });
+    });
+  </script>
+</body>
+</html>

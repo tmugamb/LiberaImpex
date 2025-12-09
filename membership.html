@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investor Membership - Libera Impex</title>
+  <link rel="stylesheet" href="membership.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="membership-header">
+    <h1>Investor Membership</h1>
+    <p>Join hands with Libera Impex in transforming transport and logistics across Kenya.</p>
+  </header>
+
+  <!-- Introduction Section -->
+  <section class="intro">
+    <h2>Why Invest with Us?</h2>
+    <p>
+      At <strong>Libera Impex</strong>, we believe in growth through partnership. 
+      Our investor program allows individuals and organizations to participate 
+      in sustainable transport, logistics, and EV technology ventures that are reshaping mobility in Kenya.
+    </p>
+    <ul>
+      <li>💰 Attractive return on investment (ROI)</li>
+      <li>🚗 Equity participation in our expanding EV fleet</li>
+      <li>🌍 Socially responsible and environmentally friendly initiatives</li>
+      <li>🤝 Transparent financial reporting and investor updates</li>
+    </ul>
+  </section>
+
+  <!-- What It Entails -->
+  <section class="entails">
+    <h2>What Membership Entails</h2>
+    <p>
+      Becoming a Libera Impex investor or transport partner means being part of a modern, well-structured
+      mobility ecosystem. To maintain quality and compliance, here are the requirements and details of our
+      membership program:
+    </p>
+
+    <div class="entail-item">
+      <h3>1. Membership Form</h3>
+      <p>
+        Every investor or partner is required to fill in our official membership form, which helps us
+        understand your investment goals, vehicle details, and preferred engagement type.  
+        The form is available below this section.
+      </p>
+    </div>
+
+    <div class="entail-item">
+      <h3>2. Membership Fee</h3>
+      <p>
+        A one-time membership fee is required upon registration.  
+        This covers administrative processing, system access, and partner onboarding materials.  
+        Fees vary depending on your partnership type and will be confirmed during approval.
+      </p>
+    </div>
+
+    <div class="entail-item">
+      <h3>3. Have a PSV Roadworthy Vehicle</h3>
+      <p>
+        All transport partners are expected to own or manage a <strong>Public Service Vehicle (PSV)</strong> 
+        that meets roadworthiness standards as set by the <strong>National Transport and Safety Authority (NTSA)</strong>.
+        Vehicles must be regularly inspected and insured before operation under Libera Impex.
+      </p>
+    </div>
+
+    <div class="entail-item">
+      <h3>4. Have a TLB (Transport Licensing Board) License</h3>
+      <p>
+        The <strong>TLB License</strong> is a mandatory document that authorizes your vehicle to engage in commercial transport.
+        Libera Impex assists partners in renewing or acquiring valid TLBs for smooth and legal operations.
+      </p>
+    </div>
+
+    <div class="entail-item">
+      <h3>5. County Seasonal Fee / Parking Insurance</h3>
+      <p>
+        Each registered vehicle must have valid county seasonal parking permits and insurance coverage.  
+        This ensures compliance with local transport regulations and provides protection to both the driver and passengers.
+      </p>
+    </div>
+  </section>
+
+  <!-- Investor Form -->
+  <section class="form-section">
+    <h2>Membership Application Form</h2>
+    <p>Kindly fill out the form below to apply for Libera Impex Membership.</p>
+
+    <form id="investorForm">
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+
+      <div class="form-group">
+        <label for="investmentType">Membership Type</label>
+        <select id="investmentType" name="investmentType" required>
+          <option value="">-- Select --</option>
+          <option value="Equity Partnership">Equity Partnership</option>
+          <option value="Fleet Owner">Fleet Owner</option>
+          <option value="EV Technology Partner">EV Technology Partner</option>
+          <option value="CSR Partner">CSR & Sustainability Partner</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="amount">Proposed Investment Amount (KES)</label>
+        <input type="number" id="amount" name="amount" required />
+      </div>
+
+      <div class="form-group">
+        <label for="message">Additional Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us more about your investment interests..."></textarea>
+      </div>
+
+      <button type="submit">Submit Application</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="membership-footer">
+    <p>© 2025 Libera Impex. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Firebase Script -->
+  <script type="module">
+    import { app, db } from "./firebaseConfig.js";
+    import { addDoc, collection, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore.js";
+
+    const investorForm = document.getElementById("investorForm");
+
+    investorForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const fullname = document.getElementById("fullname").value;
+      const email = document.getElementById("email").value;
+      const phone = document.getElementById("phone").value;
+      const investmentType = document.getElementById("investmentType").value;
+      const amount = document.getElementById("amount").value;
+      const message = document.getElementById("message").value;
+
+      try {
+        await addDoc(collection(db, "investors"), {
+          fullname,
+          email,
+          phone,
+          investmentType,
+          amount,
+          message,
+          createdAt: serverTimestamp()
+        });
+        alert("Thank you for your membership application! We’ll contact you shortly.");
+        investorForm.reset();
+      } catch (error) {
+        alert("Error submitting form: " + error.message);
+      }
+    });
+  </script>
+</body>
+</html>

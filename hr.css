@@ -1,0 +1,152 @@
+/* Hero Section (Split Background) */
+.hr-hero {
+  display: flex;
+  height: 70vh;
+  color: #fff;
+}
+
+.hero-text {
+  flex: 1;
+  background: linear-gradient(to right, #c1121f, #8a0d16);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.3rem;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.hero-img {
+  flex: 1;
+  background: url("hreg1.jpg") center/cover no-repeat;
+}
+
+/* Content Section */
+.service-content {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.service-content h2 {
+  font-size: 2rem;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.service-content p,
+.service-content ul {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.service-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.service-content ul li {
+  margin-bottom: 10px;
+}
+
+/* Highlight Section */
+.highlight {
+  background: #f8f9fa;
+  border-left: 6px solid #c1121f;
+  padding: 40px 20px;
+  margin: 40px auto;
+  border-radius: 8px;
+  max-width: 800px;
+  text-align: left;
+}
+
+/* Picture Section */
+.image-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: #fff;
+}
+
+.image-section h2 {
+  color: #0a1f44;
+  margin-bottom: 20px;
+}
+
+.hr-img {
+  max-width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0a1f44;
+  color: #fff;
+  margin-top: 40px;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Full page gradient background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(to right, rgb(193, 18, 31), #0a1f44);
+}
+
+/* Navbar */
+header {
+  background: linear-gradient(to right, rgb(193, 18, 31), #0a1f44);
+  padding: 12px 40px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: visible; /* allow dropdown to be visible */
+}
+
+.logo img {
+  height: 55px;
+  width: auto;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #ffd60a;
+}

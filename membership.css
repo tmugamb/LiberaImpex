@@ -1,0 +1,171 @@
+/* General Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+.membership-header {
+  background: linear-gradient(to right, #c1121f, #0a1f44);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.membership-header h1 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.membership-header p {
+  font-size: 1.1rem;
+}
+
+/* Intro Section */
+.intro {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.intro h2 {
+  color: #c1121f;
+  margin-bottom: 15px;
+}
+
+.intro p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  line-height: 1.7;
+}
+
+.intro ul {
+  text-align: left;
+  max-width: 600px;
+  margin: 20px auto;
+  list-style: none;
+}
+
+.intro ul li {
+  background: #fff;
+  margin-bottom: 10px;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* What It Entails Section */
+.entails {
+  background: #ffffff;
+  padding: 60px 25px;
+  max-width: 950px;
+  margin: 0 auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.entails h2 {
+  color: #0a1f44;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.entails p {
+  color: #444;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.entail-item {
+  margin-bottom: 25px;
+  background: #f8f9fa;
+  border-left: 5px solid #c1121f;
+  padding: 20px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.entail-item:hover {
+  transform: translateY(-3px);
+}
+
+.entail-item h3 {
+  color: #c1121f;
+  margin-bottom: 10px;
+}
+
+.entail-item p {
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Form Section */
+.form-section {
+  background: #fff;
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.form-section h2 {
+  color: #0a1f44;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.form-section p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #0a1f44;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  background: linear-gradient(to right, #c1121f, #0a1f44);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(to right, #a00e18, #001233);
+}
+
+/* Footer */
+.membership-footer {
+  background: #0a1f44;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 60px;
+}

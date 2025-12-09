@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Libera Impex</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="navbar">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="logo.jpg" alt="Libera Impex Logo">
+      </div>
+
+      <!-- Navigation Links -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          
+          <!-- Services Dropdown -->
+          <li class="services-menu">
+            <a href="services.html">Services ▾</a>
+            <div class="dropdown">
+              <a href="passenger.html">Passenger Transport</a>
+              <a href="parcel.html">Parcel Delivery</a>
+              <a href="insurance.html">Insurance</a>
+              <a href="hr.html">Human Resource Programs</a>
+              <a href="pushtotalk.html">Push to Talk Sale</a>
+              <a href="csr.html">Corporate Social Responsibility</a>
+              <a href="tours.html">Tours</a>
+              <a href="rice-tea.html">Rice and Tea Sale</a>
+            </div>
+          </li>
+          
+       <li class="booking-menu">
+  <a href="#" onclick="return false;">Booking ▾</a>
+  <div class="dropdown">
+    <a href="ev-booking.html">Electrical Vehicle Booking</a>
+    <a href="route-booking.html">Route Booking</a>
+  </div>
+</li>
+
+<li class="careers-menu">
+  <a href="#" onclick="return false;">Careers ▾</a>
+  <div class="dropdown">
+    <a href="careers.html">Vacancies Open</a>
+    <a href="driver-requirements.html">Driver Requirements</a>
+    <a href="conductor-requirements.html">Conductor Requirements</a>
+    <a href="stage-manager-requirements.html">Stage Manager Requirements</a>
+  </div>
+</li>
+
+          
+          <li><a href="membership.html">Investor Membership</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <!-- Profile Dropdown -->
+      <div class="profile-menu">
+        <img src="neckperson.png" alt="Profile Icon" class="profile-icon">
+        <div class="dropdown">
+          <a href="signup.html">Sign Up</a>
+          <a href="login.html">Login</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="overlay">
+      <h1>Welcome to Libera Empire</h1>
+      <p>Book your ride with a single click</p>
+
+      <!-- Booking Box -->
+      <div class="booking-box">
+        <form action="seats.html" method="GET">
+          <select name="trip">
+            <option>One Way</option>
+            <option>Round Trip</option>
+          </select>
+
+          <select name="from" required>
+            <option value="">From</option>
+            <option value="Nairobi">Nairobi</option>
+            <option value="Naivasha">Naivasha</option>
+            <option value="Kangema">Kangema</option>
+          </select>
+
+          <select name="to" required>
+            <option value="">To</option>
+            <option value="Nairobi">Nairobi</option>
+            <option value="Naivasha">Naivasha</option>
+            <option value="Kangema">Kangema</option>
+          </select>
+
+          <input type="date" name="date" required>
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section class="why-us" id="about">
+    <h2>Why Choose Libera Impex?</h2>
+    <p>
+      Because your journey deserves dignity, comfort, and reliability.  
+      At <strong>Libera Impex</strong>, we redefine travel with safe rides,  
+      friendly service, and affordable routes – every single day.
+    </p>
+  </section>
+
+  <!-- TOP DESTINATIONS -->
+  <section class="top-destinations" id="route-booking">
+    <h2>Top Destinations</h2>
+    <div class="destinations-container">
+      <!-- Nairobi to Naivasha -->
+      <div class="destination-card">
+        <img src="bus1.jpeg" alt="Naivasha" class="destination-img">
+        <div class="destination-content">
+          <h3>Nairobi → Naivasha</h3>
+          <p>Scenic rides from the city to the Great Rift Valley lakeside.</p>
+          <a href="route-booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Nairobi to Kangema -->
+      <div class="destination-card">
+        <img src="mat1.jpeg" alt="Kangema" class="destination-img">
+        <div class="destination-content">
+          <h3>Nairobi → Kangema</h3>
+          <p>Comfortable rides from the capital to Murang'a’s lush countryside.</p>
+          <a href="route-booking.html" class="btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- External JS for dropdowns -->
+  <script src="navbar.js"></script>
+</body>
+</html>

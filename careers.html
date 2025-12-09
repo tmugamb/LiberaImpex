@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers | Transport System</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #0a1f44;
+      color: black;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), 
+                  url('images/careers-bg.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #ddd;
+    }
+
+    /* Careers Section */
+    .careers-section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .careers-section h2 {
+      font-size: 36px;
+      color: white;
+      margin-bottom: 10px;
+    }
+
+    .careers-section p {
+      font-size: 18px;
+      color: white;
+      margin-bottom: 40px;
+    }
+
+    /* Job Cards */
+    .job-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .job-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 25px;
+      transition: 0.3s ease;
+    }
+
+    .job-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .job-card img {
+      width: 100%;
+      height: 180px;
+      border-radius: 12px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .job-card h3 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .job-card p {
+      font-size: 15px;
+      color: #555;
+    }
+
+    /* Join Us Section */
+    .join-section {
+      background-color: #007bff;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      margin-top: 60px;
+    }
+
+    .join-section h2 {
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    .join-section p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .join-btn {
+      background-color: white;
+      color: #007bff;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .join-btn:hover {
+      background-color: #f2f2f2;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #007bff;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Build Your Career With Us</h1>
+    <p>Join a fast-growing transport company that values integrity, teamwork, and customer satisfaction. We’re always on the lookout for passionate individuals to drive our mission forward.</p>
+  </section>
+
+  <section class="careers-section">
+    <h2>Current Openings</h2>
+    <p>Explore exciting opportunities to be part of our team.</p>
+
+    <div class="job-cards">
+      <div class="job-card">
+        <img src="meg.jpg" alt="Driver">
+        <h3>Driver</h3>
+        <p>Deliver safe and efficient transport services while upholding our company’s values. <br><a href="driver-requirements.html">View Requirements →</a></p>
+      </div>
+
+      <div class="job-card">
+        <img src="ceg.jpg" alt="Conductor">
+        <h3>Conductor</h3>
+        <p>Provide excellent customer service and assist passengers throughout their journey. <br><a href="conductor-requirements.html">View Requirements →</a></p>
+      </div>
+
+      <div class="job-card">
+        <img src="mecheg.jpg" alt="Mechanic">
+        <h3>Mechanic</h3>
+        <p>Maintain and repair vehicles to ensure reliability and safety at all times.</p>
+      </div>
+
+      <div class="job-card">
+        <img src="oeg.jpg" alt="Office Assistant">
+        <h3>Office Assistant</h3>
+        <p>Support our administrative operations and help the team run smoothly every day.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="join-section">
+    <h2>Join Our Team</h2>
+    <p>Ready to take the next step? Submit your application and become part of our dynamic family.</p>
+    <button class="join-btn">Apply Now</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Libera Impex | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Libera Impex</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Login</h1>
+    <form id="loginForm">
+      <div class="input-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required />
+      </div>
+
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required />
+      </div>
+
+      <button type="submit">Login</button>
+
+      <p class="redirect">
+        Don’t have an account? <a href="signup.html">Sign Up</a>
+      </p>
+    </form>
+  </div>
+
+  <script type="module">
+    import { app, db, auth } from "./firebaseConfig.js";
+    import { signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-auth.js";
+    import { collection, getDocs } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-firestore.js";
+
+    const form = document.getElementById("loginForm");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+
+      try {
+        const userCredential = await signInWithEmailAndPassword(auth, email, password);
+        const user = userCredential.user;
+
+        // Fetch user data from Firestore
+        const userDocs = await getDocs(collection(db, "users"));
+        let role = "user";
+
+        userDocs.forEach((doc) => {
+          if (doc.data().uid === user.uid) {
+            role = doc.data().role;
+          }
+        });
+
+        // Redirect based on role
+        if (role === "admin") {
+          window.location.href = "admin-dashboard.html";
+        } else {
+          window.location.href = "user-dashboard.html";
+        }
+
+      } catch (err) {
+        console.error(err);
+        alert("❌ Login failed: " + err.message);
+      }
+    });
+  </script>
+</body>
+</html>
